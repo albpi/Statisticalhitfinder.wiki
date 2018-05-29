@@ -1,8 +1,8 @@
 # Statistical Hit-finder
 
-**WARNING!** The main script `hitfinding.py` is meant to work on the specific CXIDB file [cxidb-78.cxi](http://www.cxidb.org/id-78.html) (downloadable at the linked page).
+**WARNING!** The main script `hitfinding.py` is now set to work on the specific CXIDB file [cxidb-78.cxi](http://www.cxidb.org/id-78.html) (downloadable at the linked page).
 
-The script performs a series of pre-processing steps on diffraction data collected at the CXI Instrument @LCLS X-ray Free Electron Laser facility ([1,2]):
+The script performs a series of preprocessing steps on diffraction data collected at the CXI Instrument @LCLS X-ray Free Electron Laser facility ([1,2]):
 * pedestals (dark subtraction)
 * per-column correction [3]
 * gain calculation
