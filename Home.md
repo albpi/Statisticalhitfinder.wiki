@@ -5,7 +5,7 @@
 The script performs a series of preprocessing steps on diffraction data collected at the CXI Instrument @LCLS X-ray Free Electron Laser facility ([1,2]):
 * pedestals (dark subtraction)
 * per-column correction [3]
-* gain calculation
+* pixels' gain calculation
 * poisson mask determination
 * mean photon count per pixel calculation
 * loglikelihood score calculation
