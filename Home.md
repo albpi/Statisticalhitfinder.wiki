@@ -3,9 +3,14 @@ To run the script, use the executable file `run.sh` in the folder `scripts`. It 
 To run it in parallel _mpi4py_ and the _h5py_ Python modules are needed. _h5py_ must be built with MPI support (instructions can be found here [http://docs.h5py.org/en/latest/mpi.html](http://docs.h5py.org/en/latest/mpi.html)).
 
 **WARNING!** The main script `hitfinding.py` is now set to work on the specific CXIDB file [cxidb-78.cxi](http://www.cxidb.org/id-78.html) (downloadable at the linked page). To change the files to work on, change `cfgfile/XXX.ini` and the `run.sh` file accordingly.
-Moreover, to change the directories where the data are taken from or/and saved, change those lines of code in the main script:
+Moreover, to change the directories where the data are taken from or/and saved, change the following variables in the code in the main script:
 
-![CODE](https://drive.google.com/file/d/1CG8ONiLAl4pyofxZFjYrwVIBuJCfaj4i/view?usp=sharing)
+
+> dir_darkrun = '/absolut_path_to_folder'
+>
+> dir_raw_data = '/XXX/' 
+>
+> wdir = '/XXX/'
 
 # Statistical Hit-finder
 
