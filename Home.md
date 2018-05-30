@@ -5,10 +5,7 @@ To run it in parallel _mpi4py_ and the _h5py_ Python modules are needed. _h5py_ 
 **WARNING!** The main script `hitfinding.py` is now set to work on the specific CXIDB file [cxidb-78.cxi](http://www.cxidb.org/id-78.html) (downloadable at the linked page). To change the files to work on, change `cfgfile/XXX.ini` and the `run.sh` file accordingly.
 Moreover, to change the directories where the data are taken from or/and saved, change those lines of code in the main script:
 
-> 
-dir_darkrun = 'XXX' 
-dir_raw_data = 'XXX'
-wdir = 'XXX'
+![CODE](https://drive.google.com/file/d/1CG8ONiLAl4pyofxZFjYrwVIBuJCfaj4i/view?usp=sharing)
 
 # Statistical Hit-finder
 
