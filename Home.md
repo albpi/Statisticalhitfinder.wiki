@@ -1,4 +1,6 @@
-To run the script, use the executable file `run.sh` in the folder `scripts`. It works on a cluster where a SLURM manager is installed.
+To run the script, use the executable file `run.sh` in the folder `scripts`. It works on a cluster where a SLURM manager is installed, typing the command:
+
+> sbatch scripts/run.sh
 
 To run it in parallel _mpi4py_ and the _h5py_ Python modules are needed. _h5py_ must be built with MPI support (instructions can be found here [http://docs.h5py.org/en/latest/mpi.html](http://docs.h5py.org/en/latest/mpi.html)).
 
