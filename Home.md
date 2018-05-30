@@ -1,3 +1,7 @@
+To run the script, use the executable file `run.sh` in the folder `scripts`. It works on a cluster where a SLURM manager is installed.
+
+To run it in parallel _mpi4py_ and the _h5py_ Python modules are needed. _h5py_ must be built with MPI support (instructions can be found here [http://docs.h5py.org/en/latest/mpi.html](http://docs.h5py.org/en/latest/mpi.html)).
+
 # Statistical Hit-finder
 
 **WARNING!** The main script `hitfinding.py` is now set to work on the specific CXIDB file [cxidb-78.cxi](http://www.cxidb.org/id-78.html) (downloadable at the linked page).
